@@ -1,0 +1,10 @@
+{
+  "name": "@pakakas/timeout",
+  "version": "1.0.0",
+  "description": "Run a command with a time limit",
+  "main": "timeout.ts",
+  "bin": {
+    "timeout": "timeout.ts"
+  },
+  "license": "ISC"
+}
